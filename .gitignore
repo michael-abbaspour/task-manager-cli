@@ -1,0 +1,15 @@
+# C++ Compiled Artifacts
+*.o
+*.obj
+*.dll
+*.exe
+*.out
+
+# CMake
+build/
+
+# MacOS
+.DS_Store
+
+# Other
+data/
